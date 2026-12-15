@@ -1,0 +1,62 @@
+{
+  "generated_at": "2026-12-15T08:59:12.479479+00:00",
+  "k": 5,
+  "n_questions": 2,
+  "rows": [
+    {
+      "config": "dense",
+      "recall_at_k": 0.0,
+      "recall_ci": [
+        0.0,
+        0.0
+      ],
+      "faithfulness": 1.0,
+      "refusal_accuracy": 1.0,
+      "p95_latency_ms": 5.04
+    },
+    {
+      "config": "sparse",
+      "recall_at_k": 0.0,
+      "recall_ci": [
+        0.0,
+        0.0
+      ],
+      "faithfulness": 1.0,
+      "refusal_accuracy": 1.0,
+      "p95_latency_ms": 5.47
+    },
+    {
+      "config": "hybrid",
+      "recall_at_k": 0.0,
+      "recall_ci": [
+        0.0,
+        0.0
+      ],
+      "faithfulness": 1.0,
+      "refusal_accuracy": 1.0,
+      "p95_latency_ms": 13.19
+    },
+    {
+      "config": "dense_rerank",
+      "recall_at_k": 0.0,
+      "recall_ci": [
+        0.0,
+        0.0
+      ],
+      "faithfulness": 1.0,
+      "refusal_accuracy": 1.0,
+      "p95_latency_ms": 5.23
+    },
+    {
+      "config": "hybrid_rerank",
+      "recall_at_k": 0.0,
+      "recall_ci": [
+        0.0,
+        0.0
+      ],
+      "faithfulness": 1.0,
+      "refusal_accuracy": 1.0,
+      "p95_latency_ms": 11.67
+    }
+  ]
+}

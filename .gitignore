@@ -1,0 +1,10 @@
+.env
+.env.local
+.venv/
+__pycache__/
+*.egg-info/
+node_modules/
+.next/
+data/**
+!data/**/
+!data/**/.gitkeep

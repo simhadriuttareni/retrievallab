@@ -1,0 +1,9 @@
+.git
+.venv
+__pycache__
+*.egg-info
+node_modules
+.next
+data
+frontend/node_modules
+frontend/.next
